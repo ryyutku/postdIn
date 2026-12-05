@@ -1,0 +1,267 @@
+[
+  {
+    "id": "1y91eri",
+    "title": "Karpathy says 1B models can beat most current LLMs",
+    "author": "Accomplished-Dark678",
+    "description": "",
+    "score": 1309,
+    "num_comments": 131,
+    "created_utc": "2026-11-30T06:51:47+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y91eri/karpathy_says_1b_models_can_beat_most_current_llms/",
+    "post_hint": null,
+    "is_gallery": true,
+    "is_video": false,
+    "media": [
+      {
+        "kind": "img",
+        "url": "https://i.redd.it/05x6n3xx5p4i1.png",
+        "local_path": "data\\images\\1y91eri_00_img.png"
+      },
+      {
+        "kind": "img",
+        "url": "https://i.redd.it/50qhyeby5p4i1.png",
+        "local_path": "data\\images\\1y91eri_01_img.png"
+      }
+    ]
+  },
+  {
+    "id": "1y90k4t",
+    "title": "27B parameter AI model now runs under 6GB of memory",
+    "author": "silvertonguesorcerer",
+    "description": "",
+    "score": 572,
+    "num_comments": 158,
+    "created_utc": "2026-11-30T06:02:49+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y90k4t/27b_parameter_ai_model_now_runs_under_6gb_of/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "is_video": true,
+    "media": [
+      {
+        "kind": "vid",
+        "url": "https://v.redd.it/qkejm9saxo4i1/CMAF_720.mp4?source=fallback",
+        "audio_candidates": [
+          "https://v.redd.it/qkejm9saxo4i1/CMAF_AUDIO_128.mp4",
+          "https://v.redd.it/qkejm9saxo4i1/CMAF_AUDIO_64.mp4",
+          "https://v.redd.it/qkejm9saxo4i1/DASH_AUDIO_128.mp4",
+          "https://v.redd.it/qkejm9saxo4i1/DASH_AUDIO_64.mp4",
+          "https://v.redd.it/qkejm9saxo4i1/DASH_audio.mp4",
+          "https://v.redd.it/qkejm9saxo4i1/audio.mp4"
+        ],
+        "local_path": "data\\images\\1y90k4t_00_vid_merged.mp4",
+        "audio_url_used": "https://v.redd.it/qkejm9saxo4i1/CMAF_AUDIO_128.mp4",
+        "merge_status": "merged"
+      }
+    ]
+  },
+  {
+    "id": "1y8ie48",
+    "title": "Karpathy says AI models are bloated with useless memorization",
+    "author": "Wonderful_Lie5157",
+    "description": "",
+    "score": 238,
+    "num_comments": 63,
+    "created_utc": "2026-11-29T16:14:57+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8ie48/karpathy_says_ai_models_are_bloated_with_useless/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "is_video": true,
+    "media": [
+      {
+        "kind": "vid",
+        "url": "https://v.redd.it/fjqh85lltk4i1/CMAF_720.mp4?source=fallback",
+        "audio_candidates": [
+          "https://v.redd.it/fjqh85lltk4i1/CMAF_AUDIO_128.mp4",
+          "https://v.redd.it/fjqh85lltk4i1/CMAF_AUDIO_64.mp4",
+          "https://v.redd.it/fjqh85lltk4i1/DASH_AUDIO_128.mp4",
+          "https://v.redd.it/fjqh85lltk4i1/DASH_AUDIO_64.mp4",
+          "https://v.redd.it/fjqh85lltk4i1/DASH_audio.mp4",
+          "https://v.redd.it/fjqh85lltk4i1/audio.mp4"
+        ],
+        "local_path": "data\\images\\1y8ie48_00_vid_merged.mp4",
+        "audio_url_used": "https://v.redd.it/fjqh85lltk4i1/CMAF_AUDIO_128.mp4",
+        "merge_status": "merged"
+      }
+    ]
+  },
+  {
+    "id": "1y7dqri",
+    "title": "Inkling 2 Mini now runs 11k tokens/s on RTX 5090",
+    "author": "Existing_Situation47",
+    "description": "",
+    "score": 232,
+    "num_comments": 55,
+    "created_utc": "2026-11-28T05:07:54+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y7dqri/inkling_2_mini_now_runs_11k_tokenss_on_rtx_5090/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "is_video": true,
+    "media": [
+      {
+        "kind": "vid",
+        "url": "https://v.redd.it/tvz1ztinda4i1/CMAF_1080.mp4?source=fallback",
+        "audio_candidates": [
+          "https://v.redd.it/tvz1ztinda4i1/CMAF_AUDIO_128.mp4",
+          "https://v.redd.it/tvz1ztinda4i1/CMAF_AUDIO_64.mp4",
+          "https://v.redd.it/tvz1ztinda4i1/DASH_AUDIO_128.mp4",
+          "https://v.redd.it/tvz1ztinda4i1/DASH_AUDIO_64.mp4",
+          "https://v.redd.it/tvz1ztinda4i1/DASH_audio.mp4",
+          "https://v.redd.it/tvz1ztinda4i1/audio.mp4"
+        ],
+        "local_path": "data\\images\\1y7dqri_00_vid_merged.mp4",
+        "audio_url_used": "https://v.redd.it/tvz1ztinda4i1/CMAF_AUDIO_128.mp4",
+        "merge_status": "merged"
+      }
+    ]
+  },
+  {
+    "id": "1y8c6mb",
+    "title": "A 22MB AI THAT CAN SEE.",
+    "author": "Normal_Middle_6984",
+    "description": "",
+    "score": 142,
+    "num_comments": 24,
+    "created_utc": "2026-11-29T11:04:46+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8c6mb/a_22mb_ai_that_can_see/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "is_video": true,
+    "media": [
+      {
+        "kind": "vid",
+        "url": "https://v.redd.it/feo9vr59aj4i1/CMAF_720.mp4?source=fallback",
+        "audio_candidates": [
+          "https://v.redd.it/feo9vr59aj4i1/CMAF_AUDIO_128.mp4",
+          "https://v.redd.it/feo9vr59aj4i1/CMAF_AUDIO_64.mp4",
+          "https://v.redd.it/feo9vr59aj4i1/DASH_AUDIO_128.mp4",
+          "https://v.redd.it/feo9vr59aj4i1/DASH_AUDIO_64.mp4",
+          "https://v.redd.it/feo9vr59aj4i1/DASH_audio.mp4",
+          "https://v.redd.it/feo9vr59aj4i1/audio.mp4"
+        ],
+        "local_path": "data\\images\\1y8c6mb_00_vid_merged.mp4",
+        "audio_url_used": "https://v.redd.it/feo9vr59aj4i1/CMAF_AUDIO_128.mp4",
+        "merge_status": "merged"
+      }
+    ]
+  },
+  {
+    "id": "1y8xuiq",
+    "title": "Open weight labs keep skipping the dense 12b-60b range that actually fits consumer GPUs",
+    "author": "MiguelConehead",
+    "description": "",
+    "score": 99,
+    "num_comments": 27,
+    "created_utc": "2026-11-30T03:37:42+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8xuiq/open_weight_labs_keep_skipping_the_dense_12b60b/",
+    "post_hint": "image",
+    "is_gallery": false,
+    "is_video": false,
+    "media": [
+      {
+        "kind": "img",
+        "url": "https://i.redd.it/35zxyaze7o4i1.jpeg",
+        "local_path": "data\\images\\1y8xuiq_00_img.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "1y871my",
+    "title": "Inkling 2 Small weighs 594B parameters and the naming is getting ridiculous",
+    "author": "lonely_virus",
+    "description": "",
+    "score": 91,
+    "num_comments": 8,
+    "created_utc": "2026-11-29T05:46:50+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y871my/inkling_2_small_weighs_594b_parameters_and_the/",
+    "post_hint": "image",
+    "is_gallery": false,
+    "is_video": false,
+    "media": [
+      {
+        "kind": "img",
+        "url": "https://i.redd.it/b0mbotnjph4i1.png",
+        "local_path": "data\\images\\1y871my_00_img.png"
+      }
+    ]
+  },
+  {
+    "id": "1y8zbu8",
+    "title": "Microsoft's BitNet runs AI inference on CPUs efficiently",
+    "author": "miwichi_suki123",
+    "description": "",
+    "score": 69,
+    "num_comments": 55,
+    "created_utc": "2026-11-30T04:55:43+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8zbu8/microsofts_bitnet_runs_ai_inference_on_cpus/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "is_video": false,
+    "media": [
+      {
+        "kind": "img",
+        "url": "https://external-preview.redd.it/YnFtY3cwd2FsbzRpMec8OdJKBZ286bGLISMUqcoSXuNF5Rne3cfXx_kEulWD.jpeg?auto=webp&s=4363b0e9623c35e85b89dbd3ae2d586e5587a971",
+        "local_path": "data\\images\\1y8zbu8_00_img.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "1y8dtdj",
+    "title": "The moment an AI model stops memorizing and starts understanding",
+    "author": "wednesdaydoktora",
+    "description": "",
+    "score": 45,
+    "num_comments": 4,
+    "created_utc": "2026-11-29T12:42:28+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8dtdj/the_moment_an_ai_model_stops_memorizing_and/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "is_video": true,
+    "media": [
+      {
+        "kind": "vid",
+        "url": "https://v.redd.it/zw0f0ttorj4i1/CMAF_720.mp4?source=fallback",
+        "audio_candidates": [
+          "https://v.redd.it/zw0f0ttorj4i1/CMAF_AUDIO_128.mp4",
+          "https://v.redd.it/zw0f0ttorj4i1/CMAF_AUDIO_64.mp4",
+          "https://v.redd.it/zw0f0ttorj4i1/DASH_AUDIO_128.mp4",
+          "https://v.redd.it/zw0f0ttorj4i1/DASH_AUDIO_64.mp4",
+          "https://v.redd.it/zw0f0ttorj4i1/DASH_audio.mp4",
+          "https://v.redd.it/zw0f0ttorj4i1/audio.mp4"
+        ],
+        "local_path": "data\\images\\1y8dtdj_00_vid_merged.mp4",
+        "audio_url_used": "https://v.redd.it/zw0f0ttorj4i1/CMAF_AUDIO_128.mp4",
+        "merge_status": "merged"
+      }
+    ]
+  },
+  {
+    "id": "1y92yyx",
+    "title": "Small AI models getting 10x context in 6 months",
+    "author": "lonely_virus",
+    "description": "",
+    "score": 30,
+    "num_comments": 1,
+    "created_utc": "2026-11-30T08:29:00+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y92yyx/small_ai_models_getting_10x_context_in_6_months/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "is_video": true,
+    "media": [
+      {
+        "kind": "vid",
+        "url": "https://v.redd.it/3jqrttrdnp4i1/CMAF_720.mp4?source=fallback",
+        "audio_candidates": [
+          "https://v.redd.it/3jqrttrdnp4i1/CMAF_AUDIO_128.mp4",
+          "https://v.redd.it/3jqrttrdnp4i1/CMAF_AUDIO_64.mp4",
+          "https://v.redd.it/3jqrttrdnp4i1/DASH_AUDIO_128.mp4",
+          "https://v.redd.it/3jqrttrdnp4i1/DASH_AUDIO_64.mp4",
+          "https://v.redd.it/3jqrttrdnp4i1/DASH_audio.mp4",
+          "https://v.redd.it/3jqrttrdnp4i1/audio.mp4"
+        ],
+        "local_path": "data\\images\\1y92yyx_00_vid_merged.mp4",
+        "audio_url_used": "https://v.redd.it/3jqrttrdnp4i1/CMAF_AUDIO_128.mp4",
+        "merge_status": "merged"
+      }
+    ]
+  }
+]

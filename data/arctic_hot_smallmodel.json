@@ -1,0 +1,897 @@
+[
+  {
+    "id": "1y91eri",
+    "title": "Karpathy says 1B models can beat most current LLMs",
+    "author": "Accomplished-Dark678",
+    "description": "",
+    "score": 1309,
+    "num_comments": 131,
+    "created_utc": "2026-11-30T06:51:47+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y91eri/karpathy_says_1b_models_can_beat_most_current_llms/",
+    "post_hint": null,
+    "is_gallery": true,
+    "image_urls": [
+      "https://i.redd.it/05x6n3xx5p4i1.png",
+      "https://i.redd.it/50qhyeby5p4i1.png"
+    ]
+  },
+  {
+    "id": "1y90k4t",
+    "title": "27B parameter AI model now runs under 6GB of memory",
+    "author": "silvertonguesorcerer",
+    "description": "",
+    "score": 572,
+    "num_comments": 158,
+    "created_utc": "2026-11-30T06:02:49+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y90k4t/27b_parameter_ai_model_now_runs_under_6gb_of/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/MTNiZDIzbGF4bzRpMROVKz7n2fmmcdbxT_h6dZTlj74JMBIjjregDl30OpMr.png?format=pjpg&auto=webp&s=afa853c6ae51a6534ccbaf6877bee18be888a5f9"
+    ]
+  },
+  {
+    "id": "1y8ie48",
+    "title": "Karpathy says AI models are bloated with useless memorization",
+    "author": "Wonderful_Lie5157",
+    "description": "",
+    "score": 238,
+    "num_comments": 63,
+    "created_utc": "2026-11-29T16:14:57+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8ie48/karpathy_says_ai_models_are_bloated_with_useless/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/dzI5Nnh2ZWx0azRpMfxElUKDAeRCrrK4eWruxyojGkeSu-gjtjrLSYfwF2On.png?format=pjpg&auto=webp&s=313bbcda51614d48d764d4c1b414ea1470da82da"
+    ]
+  },
+  {
+    "id": "1y7dqri",
+    "title": "Inkling 2 Mini now runs 11k tokens/s on RTX 5090",
+    "author": "Existing_Situation47",
+    "description": "",
+    "score": 232,
+    "num_comments": 55,
+    "created_utc": "2026-11-28T05:07:54+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y7dqri/inkling_2_mini_now_runs_11k_tokenss_on_rtx_5090/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/a3l0YmJ6a25kYTRpMVKQ8C35AhlcnyzUNvRQqU45kSUlaSy4e_jowSbY4-Ze.png?format=pjpg&auto=webp&s=d078da4fd9be1cd4d5b487b42391daf27e9891b8"
+    ]
+  },
+  {
+    "id": "1y8c6mb",
+    "title": "A 22MB AI THAT CAN SEE.",
+    "author": "Normal_Middle_6984",
+    "description": "",
+    "score": 142,
+    "num_comments": 24,
+    "created_utc": "2026-11-29T11:04:46+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8c6mb/a_22mb_ai_that_can_see/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/MzRvNDMyNjlhajRpMdd6asF7iXIyNm_qGcz0JMBCWcJ0X7ZbnODpMJlN7jzm.png?format=pjpg&auto=webp&s=3da0f7b5bd6157b4102d3d3a5f70d391fd480bc3"
+    ]
+  },
+  {
+    "id": "1y8xuiq",
+    "title": "Open weight labs keep skipping the dense 12b-60b range that actually fits consumer GPUs",
+    "author": "MiguelConehead",
+    "description": "",
+    "score": 99,
+    "num_comments": 27,
+    "created_utc": "2026-11-30T03:37:42+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8xuiq/open_weight_labs_keep_skipping_the_dense_12b60b/",
+    "post_hint": "image",
+    "is_gallery": false,
+    "image_urls": [
+      "https://i.redd.it/35zxyaze7o4i1.jpeg"
+    ]
+  },
+  {
+    "id": "1y871my",
+    "title": "Inkling 2 Small weighs 594B parameters and the naming is getting ridiculous",
+    "author": "lonely_virus",
+    "description": "",
+    "score": 91,
+    "num_comments": 8,
+    "created_utc": "2026-11-29T05:46:50+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y871my/inkling_2_small_weighs_594b_parameters_and_the/",
+    "post_hint": "image",
+    "is_gallery": false,
+    "image_urls": [
+      "https://i.redd.it/b0mbotnjph4i1.png"
+    ]
+  },
+  {
+    "id": "1y8zbu8",
+    "title": "Microsoft's BitNet runs AI inference on CPUs efficiently",
+    "author": "miwichi_suki123",
+    "description": "",
+    "score": 69,
+    "num_comments": 55,
+    "created_utc": "2026-11-30T04:55:43+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8zbu8/microsofts_bitnet_runs_ai_inference_on_cpus/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/YnFtY3cwd2FsbzRpMec8OdJKBZ286bGLISMUqcoSXuNF5Rne3cfXx_kEulWD.jpeg?auto=webp&s=4363b0e9623c35e85b89dbd3ae2d586e5587a971"
+    ]
+  },
+  {
+    "id": "1y8dtdj",
+    "title": "The moment an AI model stops memorizing and starts understanding",
+    "author": "wednesdaydoktora",
+    "description": "",
+    "score": 45,
+    "num_comments": 4,
+    "created_utc": "2026-11-29T12:42:28+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8dtdj/the_moment_an_ai_model_stops_memorizing_and/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/OTc4YjdkbW9yajRpMUR_jrwkgd0Hj0puRJ58kOmW9AE9EYiGoJzJDymNzKDZ.png?format=pjpg&auto=webp&s=c96ae1bc253d7d5eb08cbbc054795fb6da0be81a"
+    ]
+  },
+  {
+    "id": "1y92yyx",
+    "title": "Small AI models getting 10x context in 6 months",
+    "author": "lonely_virus",
+    "description": "",
+    "score": 30,
+    "num_comments": 1,
+    "created_utc": "2026-11-30T08:29:00+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y92yyx/small_ai_models_getting_10x_context_in_6_months/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/bHNlZHJ3a2RucDRpMdzKLt-jP1L2HCCGCSCzQyynvav3nIxL_NafZScyPwdQ.png?format=pjpg&auto=webp&s=b4d298dab76472c3741934127c5187782772e36c"
+    ]
+  },
+  {
+    "id": "1y7u4l8",
+    "title": "AirLLM enables running a 70-billion parameter AI model without a supercomputer.",
+    "author": "minmingsw",
+    "description": "",
+    "score": 30,
+    "num_comments": 27,
+    "created_utc": "2026-11-28T19:20:27+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y7u4l8/airllm_enables_running_a_70billion_parameter_ai/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/MnhyamR0d3JsZTRpMdZD4p8JLim3nLv2Wg0P75JzseIdPrMLtreVS0yGEImJ.png?format=pjpg&auto=webp&s=8344418c5de32dccbb7099f1ddf4a97792e1a53b"
+    ]
+  },
+  {
+    "id": "1yapw2s",
+    "title": "made a tiny AI model, 137 people downloaded it, so now i teach algorithms with an AI voice (mine is not good lol)",
+    "author": "Safe-Escape197",
+    "description": "hey guys\n\nso remember tiny-vision? the tiny model i build for learning only, the one that lets claude kinda \"watch\" videos. ya that one. when i first uploaded it to huggingface i was like ok maybe 10 download, 5 of them will be me checking if download button works. but here we are at **137 downloads on v1.0** (268 if you count old v0.1 also) and it's still going up daily. bhai i genuinely dont know who you all are but thank you so much \ud83d\ude4f you all are giving more respect to my 36M param model than my relatives give to my career choice\n\nand it's not just downloads, 8 stars on github also. my mom will be so proud if she knew what github was\n\nif you havent seen it yet:\n\n\\* huggingface: [https://huggingface.co/amartomar683/tiny-vision](https://huggingface.co/amartomar683/tiny-vision)\n\n\\* github: [https://github.com/amar683/tiny-vision](https://github.com/amar683/tiny-vision)\n\nok so now the main thing. me and my friend in crime started a channel \ud83d\ude05 two confused engineers, one channel, zero idea what we are doing but we are doing it anyway\n\n**Embracing Low Level**\n\n\\* youtube: [https://www.youtube.com/@EmbracingLowLevel](https://www.youtube.com/@EmbracingLowLevel)\n\n\\* insta: [https://www.instagram.com/embracinglowlevel/](https://www.instagram.com/embracinglowlevel/)\n\nwhat it is:\n\n\\* we explain algorithms we are learning and stuff we've been building (tiny-vision included)\n\n\\* all the animations are made with **manim** (the 3b1b library). before you ask, no we are not 3b1b, combined we are like 0.5b1b on a good day\n\n *the voice is AI,* *fish audio s2 pro*\\*. we tried recording our own voices first, listened once and both agreed the world doesn't deserve that. the AI sounds more confident about the algorithms than both of us combined tbh\n\n\\* short reels on insta, longer full explanations on youtube\n\nhonest disclaimer like last time: we took a lot of help from claude for this too. writing manim scripts, debugging why the animation suddenly flies off screen, all that. so not entirely ours, but the learning part is 100% ours and that's kind of the whole point of the channel. if we can understand it after 4 cups of chai each, you definitely can\n\nalso these videos are made by two people who once spent 2 hours debugging only to find out the file was never saved. and we still argue whose fault it was. so if you find any mistake in the explanation please roast us in comments, we will learn and fix it. that's literally why we are doing this yaar\n\nwhat kind of algorithms or topics would you guys want to see? we are open to suggestions, just don't say \"explain transformers in 60 seconds\", our manim skills are not that strong yet \ud83d\udc80\n\nthanks again for all the support on tiny-vision, still can't believe it.",
+    "score": 27,
+    "num_comments": 4,
+    "created_utc": "2026-12-02T05:08:20+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1yapw2s/made_a_tiny_ai_model_137_people_downloaded_it_so/",
+    "post_hint": null,
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/P3IFuSfMSovr1VfkBK83QE9GG4YoyvharoFFlUDZnwA.png?auto=webp&s=346bfac8e90ceee084c03093cc8e0ef030f4ee41"
+    ]
+  },
+  {
+    "id": "1y8grna",
+    "title": "Airbnb's small fine-tuned model matches GPT at 1% cost",
+    "author": "Leather-Tomorrow6334",
+    "description": "",
+    "score": 21,
+    "num_comments": 29,
+    "created_utc": "2026-11-29T15:04:42+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8grna/airbnbs_small_finetuned_model_matches_gpt_at_1/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/enV6emZnNDJoazRpMQOYlWN8aq-e8GTbl-eb_NpAMFfFI12k56n8-Ox9g8zs.png?auto=webp&s=bd9fd16852f80b3bad988f7fcbfe154923d89c43"
+    ]
+  },
+  {
+    "id": "1y8cxe6",
+    "title": "AI is not always about making models bigger.",
+    "author": "gr00vy_420",
+    "description": "",
+    "score": 19,
+    "num_comments": 3,
+    "created_utc": "2026-11-29T11:51:48+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8cxe6/ai_is_not_always_about_making_models_bigger/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/ZzRmaGVscG1pajRpMRFfNj-QKpXBUDhF-c11kugB-Xf1uNPMPTqK0tg_jRk4.png?format=pjpg&auto=webp&s=6f72705a7ca0c06a470102ba9f79110c27265a52"
+    ]
+  },
+  {
+    "id": "1y7sly3",
+    "title": "PrismML \u2014 Introducing Ternary Bonsai 2.5 27B: Powering Agentic Coding and Private Knowledge Work",
+    "author": "Lazy_Cattle3149",
+    "description": "I testet it running on my macbook air m4 16GB - vibe coding was difficult, but chat work went well. \n\ntldr: 27B Model in 16 GB Ram \"fluently\"",
+    "score": 17,
+    "num_comments": 2,
+    "created_utc": "2026-11-28T18:16:11+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y7sly3/prismml_introducing_ternary_bonsai_25_27b/",
+    "post_hint": "link",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/OLvpP-gSQa58uq-CXUfnmxOtzd3My7-3lj1CQDS2Xys.png?auto=webp&s=6bc584400da455eb78454b60273d7659de3fa042"
+    ]
+  },
+  {
+    "id": "1y8yk7m",
+    "title": "Marc Andreessen says small models catch up in 6 months",
+    "author": "Beneficial_Boss_4923",
+    "description": "",
+    "score": 14,
+    "num_comments": 33,
+    "created_utc": "2026-11-30T04:15:11+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8yk7m/marc_andreessen_says_small_models_catch_up_in_6/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/ZHdvOTAwZTNlbzRpMU4ofXcnvHcK-qdMcU1asZXzSfiqo9Rg0VlCjXa-bSt-.png?format=pjpg&auto=webp&s=b814e9748eeb21720b549171ddd5e453fc1a6306"
+    ]
+  },
+  {
+    "id": "1y9654t",
+    "title": "4-bit quantization doesn't mean the whole model is 4-bit",
+    "author": "Content_Contract_375",
+    "description": "",
+    "score": 12,
+    "num_comments": 0,
+    "created_utc": "2026-11-30T11:46:02+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y9654t/4bit_quantization_doesnt_mean_the_whole_model_is/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/NW52cmxpeGltcTRpMX7gptjqV2S53CTbJNWIOk_HhHASNMv81LpBdLxcndRN.png?format=pjpg&auto=webp&s=e2675448e0d184cbf46384ed3d0658611ef15702"
+    ]
+  },
+  {
+    "id": "1y8r496",
+    "title": "Edge0 runs a 35B model in under 3GB of RAM",
+    "author": "miwichi_suki123",
+    "description": "",
+    "score": 12,
+    "num_comments": 8,
+    "created_utc": "2026-11-29T22:16:32+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8r496/edge0_runs_a_35b_model_in_under_3gb_of_ram/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/eGp2djAyazNtbTRpMZmwIW-bNMjQM0Gr0WPAEIB9nLMJli56d-MgtjchXDNT.jpeg?format=pjpg&auto=webp&s=9e81f913dd605bbd98f9673bd3008a24e9444d5b"
+    ]
+  },
+  {
+    "id": "1y7lvdw",
+    "title": "Kimi found a way to make AI layers talk better for reasoning",
+    "author": "Beautiful_Chicken471",
+    "description": "",
+    "score": 12,
+    "num_comments": 0,
+    "created_utc": "2026-11-28T13:16:35+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y7lvdw/kimi_found_a_way_to_make_ai_layers_talk_better/",
+    "post_hint": "link",
+    "is_gallery": false,
+    "image_urls": []
+  },
+  {
+    "id": "1y8cok1",
+    "title": "Were large language models just the beginning when it comes to AI learning?",
+    "author": "Le_Doge725",
+    "description": "",
+    "score": 11,
+    "num_comments": 11,
+    "created_utc": "2026-11-29T11:36:23+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8cok1/were_large_language_models_just_the_beginning/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/M3htMXk5bHZmajRpMVW8E7qTUsHqrcVL0337hUhg-hi-R-If_rgz3DjCAQG7.png?format=pjpg&auto=webp&s=dba8a2b9bec30999f33e316cc68675e712bffc42"
+    ]
+  },
+  {
+    "id": "1yb26os",
+    "title": "CellGemma - We Need More Models Like This",
+    "author": "Syncaidius",
+    "description": "Models which actually have a positive impact on humanity. Medical research/simulation is one of those areas\n\nhttps://deepmind.google/models/gemma/cellgemma/",
+    "score": 9,
+    "num_comments": 0,
+    "created_utc": "2026-12-02T15:54:13+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1yb26os/cellgemma_we_need_more_models_like_this/",
+    "post_hint": null,
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/y5FSCxXQTxqeoGKQT2nbF9Gm867mqfdjzGJ5YpTLguI.jpeg?auto=webp&s=bc1a6edee64027d1f31b58ba5a9b38d61196d2e8"
+    ]
+  },
+  {
+    "id": "1ya2wo2",
+    "title": "Not every AI task needs a large language model",
+    "author": "Ok-Buyer-9421",
+    "description": "I've been experimenting with specialized decision models to enforce engineering rules.  \nMost of the work doesn't require intelligence at all. Glob and grep narrow down the relevant code, and a model only needs to answer a precise question.\n\nThis makes it possible to separate the company's rules from the model interpreting them.  \nI'm now exploring how much of this could run entirely locally using small decision and classification models.  \nThe goal is to keep the same executable rules regardless of which model runs underneath.  \nWould love some feedback from people working with smaller/ specialized models.",
+    "score": 9,
+    "num_comments": 5,
+    "created_utc": "2026-12-01T13:09:54+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1ya2wo2/not_every_ai_task_needs_a_large_language_model/",
+    "post_hint": null,
+    "is_gallery": false,
+    "image_urls": []
+  },
+  {
+    "id": "1y85xwb",
+    "title": "effGen builds agents from small language models \u200b",
+    "author": "darc_9",
+    "description": "",
+    "score": 8,
+    "num_comments": 0,
+    "created_utc": "2026-11-29T04:48:13+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y85xwb/effgen_builds_agents_from_small_language_models/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/Mmx6eHdvbnplaDRpMbF3uENh-XwaIpO8OKqI4PiKb2m4vx9SZeWI2ypI5UCZ.png?format=pjpg&auto=webp&s=86dd5c3f91a2b6491037043702039a1e3357f0cc"
+    ]
+  },
+  {
+    "id": "1ya1ous",
+    "title": "Literal Labs claims 7.3\u00d7 faster inference and up to 84% lower energy use with ternary training, retaining 97% of Qwen3.5 9B\u2019s benchmark score.",
+    "author": "EveYogaTech",
+    "description": "",
+    "score": 6,
+    "num_comments": 1,
+    "created_utc": "2026-12-01T12:08:25+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1ya1ous/literal_labs_claims_73_faster_inference_and_up_to/",
+    "post_hint": "image",
+    "is_gallery": false,
+    "image_urls": [
+      "https://i.redd.it/rsatzg48tx4i1.png"
+    ]
+  },
+  {
+    "id": "1y800od",
+    "title": "This would\u2019ve been cool if Qwen wasn\u2019t a thing.",
+    "author": "One-Paramedic-3203",
+    "description": "",
+    "score": 6,
+    "num_comments": 11,
+    "created_utc": "2026-11-28T23:45:09+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y800od/this_wouldve_been_cool_if_qwen_wasnt_a_thing/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/dWN4aDRqNTB4ZjRpMWFgy3CpPdQesfcLbMSpSRY5rdqFZmQ_hekGEVdV_cXa.jpeg?format=pjpg&auto=webp&s=0ce6b78ceba890e842914f0c43a62b643e0efc80"
+    ]
+  },
+  {
+    "id": "1yardmc",
+    "title": "LexiSuite 2922c5c: my all-Rust local AI stack after two full source audits (92 changes); Inkling-2-Mini reads a 262k prompt 32% faster; tensor parallel arrives as an experimental toggle for Inkling-2-Mini and Qwen3.8 FN; ahead of llama.cpp and Strata on Inkling, Flash-Next, Qwen3.8 27B & Nemotron!!!",
+    "author": "W61k3r",
+    "description": "I'm building a local AI platform from scratch in Rust: an inference engine (LexiEngine), a browser control panel (LexiPanel), an appliance OS (LexiOS) and a kernel designed around inference (LexiKernel). It boots from one USB image. It is not a wrapper around llama.cpp.\n\n\n\nA new development image went out today, one day after the last one. 92 changes this time. Here is what they are.\n\n\n\nTwo audits of the whole source\n\n\n\nThe entire tree, 2.07 million lines of Rust, went through two outside audit rounds of about 100 parts each, through four lenses: security, continuity, compatibility and speed. I then checked the findings rated high by hand against the code, one by one, and fixed what held up: 93 confirmed findings are fixed in this image. Most of this release is that work.\n\n\n\nSome of what was closed:\n\n\\- Root-only routes (system update, disk install, backup recovery) accepted an internal service header in place of the root password. They no longer do.\n\n\\- The restart export could read another instance's records through a second, unchecked parameter.\n\n\\- Full model verification saved a changed model's fingerprint before refusing it, so a second load would have accepted it.\n\n\\- A fresh fleet join code could replace an enrolled box. A replaced remote endpoint kept the API key saved for the old address.\n\n\\- The engine now checks who owns its key file, and refuses an unusable key list instead of reading it as \"no keys\".\n\n\n\nA more stable platform\n\n\n\n\\- The installer writes the firmware fallback boot file last, verifies the bytes it then uses, and gives two disks installed from one stick different identifiers.\n\n\\- Uninstall with purge refuses a folder that has a disk mounted under it.\n\n\\- An answer cut off by the token limit while tools are offered now returns \"length\" instead of a server error.\n\n\\- A model load that cannot fit no longer evicts an idle model first.\n\n\\- The Panel's Secure Boot page hands out the current certificate (the bug named in the last post is fixed). Same certificate as the last image: nothing to enroll again.\n\n\n\nInkling-2-Mini reads long prompts faster\n\n\n\nA new attention kernel for prompt processing. At a 262,144-token context a 261,632-token prompt now reads at 1,525.7 tok/s, up from 1,152.7, which is 32% faster. It sums in another order, so its output is not bit for bit the old kernel's: the two pick the same top token on 98.8% of 510 positions. One environment variable brings the old kernel back.\n\n\n\nQwen3.8 Flash-Next gets to its first token sooner\n\n\n\nThis is the 94 GB mixture-of-experts model served from one 24 GB card. First token after a 64k prompt comes 9% sooner and after a 128k prompt 10% sooner, with identical output.\n\n\n\nTensor parallel (experimental, off by default)\n\n\n\nInkling-2-Mini and Flash-Next can now split their experts across several ranks: several Vulkan devices, or several ranks on one card. It is one toggle in the Panel's New instance form and one engine option. With it off, output is bit for bit as before. With it on, output is deterministic; Flash-Next is bit for bit with two and three ranks on one card, and a 7900 XTX with an RTX 2060 as second rank works with uneven shares.\n\n\n\nSpeed, measured on this version\n\n\n\nOne Radeon RX 7900 XTX, one run each, November 30. Old version in brackets.\n\n\n\nInkling-2-Mini, 4-bit cache:\n\n\\- 16,384-token prompt: reads at 2,471.4 tok/s (2,177.6), generates at 62.9 tok/s (61.2), 137.0 with the model's draft head (132.6)\n\n\\- 261,632-token prompt: reads at 1,525.7 tok/s (1,152.7), generates at 50.1 tok/s (50.0), 64.9 with the draft head (68.1)\n\n\n\nInkling-2-Mini, 8-bit cache:\n\n\\- 16,384-token prompt: reads at 2,436.8 tok/s (2,155.7), generates at 61.0 tok/s (61.0), 135.2 with the draft head (131.6)\n\n\\- 261,632-token prompt: reads at 1,483.8 tok/s (1,140.4), generates at 43.7 tok/s (43.4)\n\n\n\nQwen3.8 Flash-Next at a 262,144-token context, time to first token:\n\n\\- after a 16k prompt: 37.5 s (36.4)\n\n\\- after a 64k prompt: 132.2 s (145.3)\n\n\\- after a 128k prompt: 266.7 s (295.8)\n\n\\- after a 256k prompt: 559.6 s (new row)\n\n\n\nQwen3.8 Flash-Next, generation:\n\n\\- after a 16k prompt: 6.90 tok/s (7.64)\n\n\\- after a 64k prompt: 12.73 tok/s (12.49)\n\n\\- after a 128k prompt: 9.54 tok/s (9.56)\n\n\n\nThings I am not hiding:\n\n\\- Flash-Next gained nothing at a 16k prompt, and its generation there came out lower than last time (6.90 against 7.64). Both are single runs; I have not measured it enough to say whether that is real.\n\n\\- Drafted generation on Inkling after the 262k prompt was 64.9 tok/s against 68.1 last time. Drafted speed follows how many drafts the prompt lets through.\n\n\\- Tensor parallel is not benchmarked on a machine with two fast cards: I do not have one. On a single card it is slower than one rank, because rows cross through system memory. It is there so people with the hardware can use it and tell me.\n\n\\- I did not re-run llama.cpp and Strata on this version. The comparison tables on the benchmark page are from version d484004 (November 27 to 28) and say so.\n\n\n\nWhat it is not, yet\n\n\n\n\\- A development build, not a production release\n\n\\- Developed and measured on one card (7900 XTX, Vulkan). Other cards are less tested\n\n\\- The kernel's own GPU drivers have not run on a real card in this version; the Linux boot entry is the one for daily use\n\n\\- The Windows installer is on the stick but has not been run on a Windows PC; no macOS installer yet\n\n\n\nTested\n\n\n\nEvery test in the tree ran on this version: 17,997 tests, none failed. Both images passed nine Secure Boot checks in a VM, and the plain image passed an 18-step install to a disk.\n\n\n\nLinks\n\n\n\nDownload (960 MB USB image, boots to the Panel):\n\n[https://lexipanel.com/download/](https://lexipanel.com/download/)\n\n\n\nAll-in-one image with Inkling-2-Mini inside (18.7 GB, needs a 32 GB stick):\n\n[https://huggingface.co/Wa1k3r/Inkling-2-Mini-NVFP4exp-Q8-draft-LexiSuite-AIO-for-AMD-RDNA](https://huggingface.co/Wa1k3r/Inkling-2-Mini-NVFP4exp-Q8-draft-LexiSuite-AIO-for-AMD-RDNA)\n\n\n\nAll 92 changes, one line each:\n\n[https://github.com/W61k3r/LexiSuite-Releases/wiki/Changes-2922c5c](https://github.com/W61k3r/LexiSuite-Releases/wiki/Changes-2922c5c)\n\n\n\nBenchmarks and method:\n\n[https://github.com/W61k3r/LexiSuite-Releases/wiki/Benchmarks](https://github.com/W61k3r/LexiSuite-Releases/wiki/Benchmarks)\n\n\n\nHappy to answer questions about the audits, tensor parallel or the engine.",
+    "score": 5,
+    "num_comments": 0,
+    "created_utc": "2026-12-02T06:30:32+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1yardmc/lexisuite_2922c5c_my_allrust_local_ai_stack_after/",
+    "post_hint": "link",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/1Oqhg6aGZx3OWWWOpgB7MdIgvPiKsxalwB-I8j-Wfp0.png?auto=webp&s=c5a12eb3b8957e40ec58044c4dfa97ce245f3fac"
+    ]
+  },
+  {
+    "id": "1y95s6v",
+    "title": "I can already tell this is bad news \ud83d\ude2d",
+    "author": "wednesdaydoktora",
+    "description": "",
+    "score": 5,
+    "num_comments": 17,
+    "created_utc": "2026-11-30T11:24:09+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y95s6v/i_can_already_tell_this_is_bad_news/",
+    "post_hint": "image",
+    "is_gallery": false,
+    "image_urls": [
+      "https://i.redd.it/ly2e62smiq4i1.jpeg"
+    ]
+  },
+  {
+    "id": "1y78vzi",
+    "title": "My keyboard lets you choose from 10+ ASR/SLM/LLM models for speech recognition. Offline, running on your Android. BYOK supported too",
+    "author": "ThePrettySwellGuy",
+    "description": "",
+    "score": 5,
+    "num_comments": 0,
+    "created_utc": "2026-11-28T00:48:47+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y78vzi/my_keyboard_lets_you_choose_from_10_asrslmllm/",
+    "post_hint": "image",
+    "is_gallery": false,
+    "image_urls": [
+      "https://i.redd.it/zynf6hbt294i1.jpeg"
+    ]
+  },
+  {
+    "id": "1y8v48z",
+    "title": "MIT's ImpactBench measures AI harm in three dimensions",
+    "author": "Wonderful_Lie5157",
+    "description": "",
+    "score": 4,
+    "num_comments": 2,
+    "created_utc": "2026-11-30T01:22:30+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8v48z/mits_impactbench_measures_ai_harm_in_three/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/bWIwenN1ejZqbjRpMXTO2xyocMvzjfRgyPAei7ai556_nMKX11ouJXdPwqG4.png?auto=webp&s=42312cda498ae4d4cf23bc410ffe18f5b3e71524"
+    ]
+  },
+  {
+    "id": "1y7jint",
+    "title": "8GB VRAM SLMs are now actually viable",
+    "author": "Normal_Middle_6984",
+    "description": "",
+    "score": 4,
+    "num_comments": 1,
+    "created_utc": "2026-11-28T11:00:51+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y7jint/8gb_vram_slms_are_now_actually_viable/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/M2U4dXpwaWY0YzRpMQBnvVtFLdA0L44ELjkCYGQfmFdmIyXeanlN8UpKKM3h.png?format=pjpg&auto=webp&s=c21fae8ff264e7949a12e410a06e1087c555f4aa"
+    ]
+  },
+  {
+    "id": "1y7gj5g",
+    "title": "LexiSuite d484004: my all-Rust local AI stack (own kernel, OS, engine, panel) - 206 changes in two days, Inkling-2-Mini at 131 tok/s on one 7900 XTX",
+    "author": "W61k3r",
+    "description": "AIO USB/VM/Drive image with Inkling 2 Mini baked here: [https://huggingface.co/Wa1k3r/Inkling-2-Mini-NVFP4exp-Q8-draft-LexiSuite-AIO-for-AMD-RDNA](https://huggingface.co/Wa1k3r/Inkling-2-Mini-NVFP4exp-Q8-draft-LexiSuite-AIO-for-AMD-RDNA)\n\nI'm building a local AI platform from scratch in Rust: an inference engine (LexiEngine), a browser control panel (LexiPanel), an appliance OS (LexiOS) and a kernel designed around inference (LexiKernel). It boots from one USB image. It is not a wrapper around llama.cpp, and there is no third-party code in the product.\n\nA new development image went out today. Here is what changed since the last one two days ago, and what the work actually was.\n\nThe Panel was rebuilt, page by page (66 changes)\n\nThe old Panel worked but read like an engineering console: raw JSON on screen, fields with no labels, boxes inside boxes, internal jargon everywhere. I went through it by hand.\n\n\\- One header and one navigation instead of five stacked bars\n\n\\- 12 themes\n\n\\- A file and folder picker on every path field, so nothing has to be typed\n\n\\- Right-click menus on instances, files and table cells\n\n\\- Parameters grouped in the order you set them, with a device chooser for the instance's cards\n\n\\- Switch an instance between LexiEngine and llama.cpp from one page\n\n\\- Hardware, Diagnostics, Power, GPU tuning and Models rewritten in plain words (temperatures in degrees, problems listed first)\n\n\\- An abliteration lab where you pick models with toggles and pick the drive to write to; the original is never touched\n\n\\- A layout choice: top tabs, or a side tree like a hypervisor console\n\nLexiKernel went from one core to all of them (99 changes)\n\nUntil now my kernel ran all threads of a program on a single CPU. That was the biggest gap between it and Linux. Three rounds of work went into closing it: per-CPU timers and scheduling, threads that move between cores with their full vector state, memory handled per NUMA node, huge pages, and TLB shootdowns that a core answers even in the middle of a long system call. It now boots with every core in use and served the Panel to 8 clients at 2, 4 and 8 CPUs in a VM with no failed requests.\n\nThe kernel's own GPU drivers for AMD, NVIDIA and Intel are compiled into this build too. They have not run on a real card in this version yet. That is the next milestone, and until then GPU work under LexiKernel goes through a Linux guest. The image also boots LexiOS on Linux 7.4, which is what you want for daily use today.\n\nLexiEngine (27 changes)\n\n\\- Groundwork for splitting one model across several cards (serving across cards is not in this build)\n\n\\- New draft options for Inkling 2, off by default until they are measured\n\n\\- A quantizer that trains with the rounding in the loop instead of rounding afterwards\n\n\\- The whole tree moved to Rust 1.100.1\n\nSpeed, measured on this version\n\nInkling-2-Mini (the looped mixture-of-experts model released Nov 20), one Radeon RX 7900 XTX, 4-bit KV cache, greedy, one run each, measured Nov 27-28.\n\nAfter a 16,384-token prompt:\n\n\\- LexiEngine: prompt 2,244 tok/s, generation 64.6 tok/s, 131.1 tok/s with the model's own draft head\n\n\\- llama.cpp b12722: prompt 1,060 tok/s, generation 42.9 tok/s\n\n\\- Strata 0.2.23 (8-bit cache, it refuses 4-bit on this card): prompt 2,075 tok/s, generation 53.9 tok/s\n\nLong context on LexiEngine:\n\n\\- 261,632-token prompt: 1,157 tok/s reading, then 48.7 tok/s (63.2 with the draft head)\n\n\\- 523,264-token prompt: 766 tok/s reading, then 39.5 tok/s (46.8 with the draft head)\n\n\\- 10 of 10 planted facts recalled at both depths\n\nDrafted output was identical to plain output in every run.\n\nTwo notes so nobody says I hid them. The llama.cpp number is from the Nov 25 build: the build I fetched today ran this model at 7.6 tok/s on this card, which looks like a bug on their side, so I did not use it. And llama.cpp needs a 26-line loader change to open my file, because the file also carries the draft head and image tower.\n\nWhat it is not, yet\n\n\\- A development build, not a production release\n\n\\- Developed and measured on one card (7900 XTX, Vulkan). Other cards are less tested\n\n\\- The kernel's own GPU drivers have not run on a card in this version\n\n\\- The Windows installer is on the stick but has not been run on a Windows PC; no macOS installer yet\n\n\\- Installing to an internal disk is not in this image\n\n\\- Only Inkling has been benchmarked on this exact version; my 27B numbers are from a build nine days older and are being re-run\n\nTested\n\nEvery test in the tree ran on this version: 17,932 tests, none failed. Both images passed their Secure Boot checks in a VM.\n\nLinks\n\nDownload (381 MB USB image, boots to the Panel):\n\n[https://lexipanel.com/download/](https://lexipanel.com/download/)\n\nAll-in-one image with Inkling-2-Mini inside (18.1 GB, needs a 32 GB stick):\n\n[https://huggingface.co/Wa1k3r/Inkling-2-Mini-NVFP4exp-Q8-draft-LexiSuite-AIO-for-AMD-RDNA](https://huggingface.co/Wa1k3r/Inkling-2-Mini-NVFP4exp-Q8-draft-LexiSuite-AIO-for-AMD-RDNA)\n\nEvery one of the 206 changes, one line each:\n\n[https://github.com/W61k3r/LexiSuite-Releases/wiki/Changes-d484004](https://github.com/W61k3r/LexiSuite-Releases/wiki/Changes-d484004)\n\nBenchmarks and method:\n\n[https://github.com/W61k3r/LexiSuite-Releases/wiki/Benchmarks](https://github.com/W61k3r/LexiSuite-Releases/wiki/Benchmarks)\n\nHappy to answer questions about the kernel work or the engine.",
+    "score": 4,
+    "num_comments": 0,
+    "created_utc": "2026-11-28T07:49:37+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y7gj5g/lexisuite_d484004_my_allrust_local_ai_stack_own/",
+    "post_hint": "link",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/M60lrSy1NiEHpuflYhQZrf7ngC3vBEjoD3pevhv-U-8.png?auto=webp&s=e5d88b063e70b2e4bec860c144eb2f9e4cbb8448"
+    ]
+  },
+  {
+    "id": "1y97fb5",
+    "title": "Tokenmaxxing means more AI startups, not a slowdown",
+    "author": "cherieb0mb",
+    "description": "",
+    "score": 3,
+    "num_comments": 1,
+    "created_utc": "2026-11-30T12:55:32+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y97fb5/tokenmaxxing_means_more_ai_startups_not_a_slowdown/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/dTd1cndnbnd5cTRpMUKD2eYZE00ZIVy8Nza3Lv0-f_vnHlodSEhu1ZvTQ2he.png?format=pjpg&auto=webp&s=7c50bd9f9fd7e3cc2f32ca4f1fb0c0117ba3c6ce"
+    ]
+  },
+  {
+    "id": "1y939me",
+    "title": "LexiSuite 2922c5c: my all-Rust local AI stack after two full source audits (92 changes); Inkling-2-Mini reads a 262k prompt 32% faster; tensor parallel arrives as an experimental toggle for Inkling-2-Mini and Qwen3.8 Flash-Next; ahead of llama.cpp and Strata on Inkling, QFN, Qwen3.8 27B and Nemotron",
+    "author": "W61k3r",
+    "description": "I'm building a local AI platform from scratch in Rust: an inference engine (LexiEngine), a browser control panel (LexiPanel), an appliance OS (LexiOS) and a kernel designed around inference (LexiKernel). It boots from one USB image. It is not a wrapper around llama.cpp.\n\n[https://huggingface.co/Wa1k3r/Inkling-2-Mini-NVFP4exp-Q8-draft-LexiSuite-AIO-for-AMD-RDNA/tree/main](https://huggingface.co/Wa1k3r/Inkling-2-Mini-NVFP4exp-Q8-draft-LexiSuite-AIO-for-AMD-RDNA/tree/main)\n\nA new development image went out today, one day after the last one. 92 changes this time. Here is what they are.\n\n\n\nTwo audits of the whole source\n\n\n\nThe entire tree, 2.07 million lines of Rust, went through two outside audit rounds of about 100 parts each, through four lenses: security, continuity, compatibility and speed. I then checked the findings rated high by hand against the code, one by one, and fixed what held up: 93 confirmed findings are fixed in this image. Most of this release is that work.\n\n\n\nSome of what was closed:\n\n\\- Root-only routes (system update, disk install, backup recovery) accepted an internal service header in place of the root password. They no longer do.\n\n\\- The restart export could read another instance's records through a second, unchecked parameter.\n\n\\- Full model verification saved a changed model's fingerprint before refusing it, so a second load would have accepted it.\n\n\\- A fresh fleet join code could replace an enrolled box. A replaced remote endpoint kept the API key saved for the old address.\n\n\\- The engine now checks who owns its key file, and refuses an unusable key list instead of reading it as \"no keys\".\n\n\n\nA more stable platform\n\n\n\n\\- The installer writes the firmware fallback boot file last, verifies the bytes it then uses, and gives two disks installed from one stick different identifiers.\n\n\\- Uninstall with purge refuses a folder that has a disk mounted under it.\n\n\\- An answer cut off by the token limit while tools are offered now returns \"length\" instead of a server error.\n\n\\- A model load that cannot fit no longer evicts an idle model first.\n\n\\- The Panel's Secure Boot page hands out the current certificate (the bug named in the last post is fixed). Same certificate as the last image: nothing to enroll again.\n\n\n\nInkling-2-Mini reads long prompts faster\n\n\n\nA new attention kernel for prompt processing. At a 262,144-token context a 261,632-token prompt now reads at 1,525.7 tok/s, up from 1,152.7, which is 32% faster. It sums in another order, so its output is not bit for bit the old kernel's: the two pick the same top token on 98.8% of 510 positions. One environment variable brings the old kernel back.\n\n\n\nQwen3.8 Flash-Next gets to its first token sooner\n\n\n\nThis is the 94 GB mixture-of-experts model served from one 24 GB card. First token after a 64k prompt comes 9% sooner and after a 128k prompt 10% sooner, with identical output.\n\n\n\nTensor parallel (experimental, off by default)\n\n\n\nInkling-2-Mini and Flash-Next can now split their experts across several ranks: several Vulkan devices, or several ranks on one card. It is one toggle in the Panel's New instance form and one engine option. With it off, output is bit for bit as before. With it on, output is deterministic; Flash-Next is bit for bit with two and three ranks on one card, and a 7900 XTX with an RTX 2060 as second rank works with uneven shares.\n\n\n\nSpeed, measured on this version\n\n\n\nOne Radeon RX 7900 XTX, one run each, November 30. Old version in brackets.\n\n\n\nInkling-2-Mini, 4-bit cache:\n\n\\- 16,384-token prompt: reads at 2,471.4 tok/s (2,177.6), generates at 62.9 tok/s (61.2), 137.0 with the model's draft head (132.6)\n\n\\- 261,632-token prompt: reads at 1,525.7 tok/s (1,152.7), generates at 50.1 tok/s (50.0), 64.9 with the draft head (68.1)\n\n\n\nInkling-2-Mini, 8-bit cache:\n\n\\- 16,384-token prompt: reads at 2,436.8 tok/s (2,155.7), generates at 61.0 tok/s (61.0), 135.2 with the draft head (131.6)\n\n\\- 261,632-token prompt: reads at 1,483.8 tok/s (1,140.4), generates at 43.7 tok/s (43.4)\n\n\n\nQwen3.8 Flash-Next at a 262,144-token context, time to first token:\n\n\\- after a 16k prompt: 37.5 s (36.4)\n\n\\- after a 64k prompt: 132.2 s (145.3)\n\n\\- after a 128k prompt: 266.7 s (295.8)\n\n\\- after a 256k prompt: 559.6 s (new row)\n\n\n\nQwen3.8 Flash-Next, generation:\n\n\\- after a 16k prompt: 6.90 tok/s (7.64)\n\n\\- after a 64k prompt: 12.73 tok/s (12.49)\n\n\\- after a 128k prompt: 9.54 tok/s (9.56)\n\n\n\nThings I am not hiding:\n\n\\- Flash-Next gained nothing at a 16k prompt, and its generation there came out lower than last time (6.90 against 7.64). Both are single runs; I have not measured it enough to say whether that is real.\n\n\\- Drafted generation on Inkling after the 262k prompt was 64.9 tok/s against 68.1 last time. Drafted speed follows how many drafts the prompt lets through.\n\n\\- Tensor parallel is not benchmarked on a machine with two fast cards: I do not have one. On a single card it is slower than one rank, because rows cross through system memory. It is there so people with the hardware can use it and tell me.\n\n\\- I did not re-run llama.cpp and Strata on this version. The comparison tables on the benchmark page are from version d484004 (November 27 to 28) and say so.\n\n\n\nWhat it is not, yet\n\n\n\n\\- A development build, not a production release\n\n\\- Developed and measured on one card (7900 XTX, Vulkan). Other cards are less tested\n\n\\- The kernel's own GPU drivers have not run on a real card in this version; the Linux boot entry is the one for daily use\n\n\\- The Windows installer is on the stick but has not been run on a Windows PC; no macOS installer yet\n\n\n\nTested\n\n\n\nEvery test in the tree ran on this version: 17,997 tests, none failed. Both images passed nine Secure Boot checks in a VM, and the plain image passed an 18-step install to a disk.\n\n\n\nLinks\n\n\n\nDownload (960 MB USB image, boots to the Panel):\n\n[https://lexipanel.com/download/](https://lexipanel.com/download/)\n\n\n\nAll-in-one image with Inkling-2-Mini inside (18.7 GB, needs a 32 GB stick):\n\n[https://huggingface.co/Wa1k3r/Inkling-2-Mini-NVFP4exp-Q8-draft-LexiSuite-AIO-for-AMD-RDNA](https://huggingface.co/Wa1k3r/Inkling-2-Mini-NVFP4exp-Q8-draft-LexiSuite-AIO-for-AMD-RDNA)\n\n\n\nAll 92 changes, one line each:\n\n[https://github.com/W61k3r/LexiSuite-Releases/wiki/Changes-2922c5c](https://github.com/W61k3r/LexiSuite-Releases/wiki/Changes-2922c5c)\n\n\n\nBenchmarks and method:\n\n[https://github.com/W61k3r/LexiSuite-Releases/wiki/Benchmarks](https://github.com/W61k3r/LexiSuite-Releases/wiki/Benchmarks)\n\n\n\nHappy to answer questions about the audits, tensor parallel or the engine.",
+    "score": 3,
+    "num_comments": 0,
+    "created_utc": "2026-11-30T08:48:13+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y939me/lexisuite_2922c5c_my_allrust_local_ai_stack_after/",
+    "post_hint": "link",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/14FPipQnorBB3Q4RdC7F71Ix01668noPitJU9KgIl6w.png?auto=webp&s=1601a1e6ec55a3587d42d029a611fd563bcba4b9"
+    ]
+  },
+  {
+    "id": "1yb2vco",
+    "title": "Welcome to r/\u200bSmallModel!",
+    "author": "subscriber-goal",
+    "description": "This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/SmallModel/comments/1yb2vco)",
+    "score": 2,
+    "num_comments": 0,
+    "created_utc": "2026-12-02T16:19:20+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1yb2vco/welcome_to_rsmallmodel/",
+    "post_hint": null,
+    "is_gallery": false,
+    "image_urls": []
+  },
+  {
+    "id": "1y8youm",
+    "title": "Inference engineering resources are gaining traction",
+    "author": "gojo-sakata-4567",
+    "description": "",
+    "score": 2,
+    "num_comments": 2,
+    "created_utc": "2026-11-30T04:22:02+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8youm/inference_engineering_resources_are_gaining/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/dHV5eXkxcmFmbzRpMe_IgFLVBmeLJ-a3dSWuSSkGinIX_Ybx7t8kNsF4iXzJ.png?auto=webp&s=0ebd34407a04ebbaf783aa5740139698270dd19f"
+    ]
+  },
+  {
+    "id": "1yavcny",
+    "title": "My router hit 72% accuracy on familiar workflows. On a held-out workflow, it got 26%.",
+    "author": "Wild_Engineer4573",
+    "description": "I was testing whether GemmaRouter could pick the right option from an agent trace or a policy question. On my first test split, the best version scored 72.05%. Then I changed how I split the data.  \n  \nA bit of context on that first result: the released router head scored 39.20%, a little below a simple cosine-similarity baseline at 40.95%. Retraining the head on the task brought it to 61.50%. The 72.05% came from an experimental version where I unfroze 12 encoder layers and let the model read the state, question, and all the options together.  \n  \nFor the next run I trained on three workflows and saved the entire fourth one for testing. It had 500 examples about agent-trace observability. The retrained head got 27.0%, the joint model got 26.4%, and plain cosine similarity got 28.8%. On that split, I could have skipped training and come out slightly ahead.  \n  \nThis was one held-out workflow and one seed. If I were adding a new family of tools tomorrow, I\u2019d test it as a group before trusting the accuracy figure from the familiar workflows.  \n  \nOne detail if you try the released SDK: 11.6M is the size of the routing head. It sits on a 271M-parameter encoder. With the candidate options cached, the head takes about 7\u201312 ms on CPU, and each request still needs a query encoding.  \n  \nIf you\u2019ve tested a router on a new tool family, how did you choose what to hold out?  \n  \nResults by workflow: [https://huggingface.co/Ajeet-001/embeddinggemma2-decision-router](https://huggingface.co/Ajeet-001/embeddinggemma2-decision-router)  \nSDK: [https://github.com/Ajeetkrup/gemmarouter](https://github.com/Ajeetkrup/gemmarouter)",
+    "score": 1,
+    "num_comments": 0,
+    "created_utc": "2026-12-02T10:36:04+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1yavcny/my_router_hit_72_accuracy_on_familiar_workflows/",
+    "post_hint": null,
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/9NaaGotPX2l1GfBr65jGgGYb2aSUkzJ-dJlCRbcifYY.png?auto=webp&s=61aa4b874c0c8299104932e2ac8a226d5e03e5e2"
+    ]
+  },
+  {
+    "id": "1ya9gxx",
+    "title": "V-CORE (\u2113\u2081)-Certified & Universal Metric Mismatch: Sub-1-Bit Lattice Quantization (E\u2088 / \u039b\u2082\u2084) & 1.58-Bit Engine with a 27-Module Lean 4 Verification Core (+ Pre-quantized Qwen2.5 & Granite-Docling GGUFs)",
+    "author": "MarkovEfim",
+    "description": "[removed]",
+    "score": 1,
+    "num_comments": 0,
+    "created_utc": "2026-12-01T17:31:15+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1ya9gxx/vcore_\u2113\u2081certified_universal_metric_mismatch/",
+    "post_hint": "image",
+    "is_gallery": false,
+    "image_urls": [
+      "https://i.redd.it/a9qczag1hz4i1.png"
+    ]
+  },
+  {
+    "id": "1y9fe5o",
+    "title": "Neurophic has achieved 95.3% on LoCoMo",
+    "author": "NeurophicAI",
+    "description": "",
+    "score": 1,
+    "num_comments": 0,
+    "created_utc": "2026-11-30T18:16:20+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y9fe5o/neurophic_has_achieved_953_on_locomo/",
+    "post_hint": "link",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/Km01pZyja6ar8Y45TvopS_V6krN679mGyl7h4sjg9pI.png?auto=webp&s=48377b6959f74c67ff0f3d053d2cd0b1c490088f"
+    ]
+  },
+  {
+    "id": "1y961a0",
+    "title": "Claude Haiku 5.5 is 75% cheaper to run than its predecessor",
+    "author": "Hodgegekw",
+    "description": "",
+    "score": 1,
+    "num_comments": 0,
+    "created_utc": "2026-11-30T11:39:35+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y961a0/claude_haiku_55_is_75_cheaper_to_run_than_its/",
+    "post_hint": null,
+    "is_gallery": true,
+    "image_urls": [
+      "https://i.redd.it/5mv0x2ndlq4i1.jpeg",
+      "https://i.redd.it/g9n5pmudlq4i1.jpeg",
+      "https://i.redd.it/ps1wzb1elq4i1.jpeg"
+    ]
+  },
+  {
+    "id": "1y944tw",
+    "title": "An extraordinary failure for Satya Nadella, Microsoft.",
+    "author": "Roses_Sun",
+    "description": "",
+    "score": 1,
+    "num_comments": 7,
+    "created_utc": "2026-11-30T09:43:31+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y944tw/an_extraordinary_failure_for_satya_nadella/",
+    "post_hint": "image",
+    "is_gallery": false,
+    "image_urls": [
+      "https://i.redd.it/3mavtaio0q4i1.jpeg"
+    ]
+  },
+  {
+    "id": "1y91imm",
+    "title": "744B parameter AI model runs on a laptop without GPU",
+    "author": "ProfessionalField539",
+    "description": "",
+    "score": 1,
+    "num_comments": 7,
+    "created_utc": "2026-11-30T06:58:26+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y91imm/744b_parameter_ai_model_runs_on_a_laptop_without/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/YmE0aTlkcTc3cDRpMdX-9cAOkwfWYJJpjezmnl4Aqu_VTT3yQ-hsL7TIi05U.png?format=pjpg&auto=webp&s=d84d514fae1f89ca26f193d27273f3307a906f97"
+    ]
+  },
+  {
+    "id": "1y91e4z",
+    "title": "Quantization vs distillation",
+    "author": "Slow_Shirt1362",
+    "description": "",
+    "score": 1,
+    "num_comments": 0,
+    "created_utc": "2026-11-30T06:50:45+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y91e4z/quantization_vs_distillation/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/bWZneGo2bnU1cDRpMbQxh6Fo9_VBJMsIFalqfE8L8kg0TzEconVXH62i8xcQ.png?format=pjpg&auto=webp&s=10b64ccda4f5f1b31affbc1455ec824609cd0521"
+    ]
+  },
+  {
+    "id": "1y9038l",
+    "title": "Airbnb's small fine-tuned model matches GPT at 1% cost",
+    "author": "Adventurous_Edge_614",
+    "description": "",
+    "score": 1,
+    "num_comments": 0,
+    "created_utc": "2026-11-30T05:36:33+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y9038l/airbnbs_small_finetuned_model_matches_gpt_at_1/",
+    "post_hint": "link",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/enV6emZnNDJoazRpMQOYlWN8aq-e8GTbl-eb_NpAMFfFI12k56n8-Ox9g8zs.png?format=pjpg&auto=webp&s=1bd0b1644581736f0dd853b525e775a23fd636c7"
+    ]
+  },
+  {
+    "id": "1y8ycvb",
+    "title": "35B AI model runs on iPhone with just 2GB of memory",
+    "author": "Remarkable-Ad-1860",
+    "description": "",
+    "score": 1,
+    "num_comments": 4,
+    "created_utc": "2026-11-30T04:04:17+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8ycvb/35b_ai_model_runs_on_iphone_with_just_2gb_of/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/MmR5ZG1iYzVjbzRpMXLoJ1hOcCHLjA_Fq7l7wymSYcBsE0BFfVJrZrhGUtM9.png?format=pjpg&auto=webp&s=7f5a772fbaeb4cd5fb90ffe4e5eb3fb87fbeca44"
+    ]
+  },
+  {
+    "id": "1y8vttc",
+    "title": "Are my computer specs good enough to run YOLO with OpenCV?",
+    "author": "Awkward_Sell3179",
+    "description": "",
+    "score": 1,
+    "num_comments": 0,
+    "created_utc": "2026-11-30T01:57:45+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8vttc/are_my_computer_specs_good_enough_to_run_yolo/",
+    "post_hint": "link",
+    "is_gallery": false,
+    "image_urls": []
+  },
+  {
+    "id": "1y8m07z",
+    "title": "Pithos CORE: inferenza LiquidAI LFM3-1.7B e LFM2.5-350M in linguaggio assembly NASM x86-64, su Linux e come sistema operativo autonomo che si avvia da BIOS o UEFI in una console di chat Unicode. Nessuna libreria libc.",
+    "author": "WritHerAI",
+    "description": "",
+    "score": 1,
+    "num_comments": 0,
+    "created_utc": "2026-11-29T18:41:50+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8m07z/pithos_core_inferenza_liquidai_lfm317b_e/",
+    "post_hint": "rich:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/NqW3AT0kmTJYnsKcI-Mhxp2W_rWiY-vJS2L3kcI8Eqw.jpeg?format=pjpg&auto=webp&s=a34206f6299eab4aca39b12537277db4ed251c07"
+    ]
+  },
+  {
+    "id": "1y8lvz1",
+    "title": "PS5",
+    "author": "Royal_Stay_6502",
+    "description": "What performance can one get on a jailbroken ps5?",
+    "score": 1,
+    "num_comments": 0,
+    "created_utc": "2026-11-29T18:36:59+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8lvz1/ps5/",
+    "post_hint": null,
+    "is_gallery": false,
+    "image_urls": []
+  },
+  {
+    "id": "1y86zi3",
+    "title": "5 New Small AI Models Worth Bookmarking for Real Work",
+    "author": "RemnanT05",
+    "description": "",
+    "score": 1,
+    "num_comments": 0,
+    "created_utc": "2026-11-29T05:43:23+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y86zi3/5_new_small_ai_models_worth_bookmarking_for_real/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/NTRpZmNlZndvaDRpMTuhImd9OZr7h4tLkA81JCTJrEb9j821Jd6mJGvki74M.png?format=pjpg&auto=webp&s=7598d9be9201e5386914551efa5768022342746e"
+    ]
+  },
+  {
+    "id": "1y9639a",
+    "title": "China's new open-source AI model beats GPT-5 at 7x lower cost",
+    "author": "Creative_Bed_232",
+    "description": "",
+    "score": 0,
+    "num_comments": 8,
+    "created_utc": "2026-11-30T11:43:03+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y9639a/chinas_new_opensource_ai_model_beats_gpt5_at_7x/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/eDl5NWhwbHpscTRpMRDlyXvEWhvxNswWkTVhEO6ozSbS3jVDGhNUJaXoNiCV.jpeg?format=pjpg&auto=webp&s=bf0b238dcbf71ff32ce5d3cd07c4d25a202901de"
+    ]
+  },
+  {
+    "id": "1y9632g",
+    "title": "Claude Haiku 5.5 is 75% cheaper to run than its predecessor",
+    "author": "Hodgegekw",
+    "description": "",
+    "score": 0,
+    "num_comments": 22,
+    "created_utc": "2026-11-30T11:42:42+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y9632g/claude_haiku_55_is_75_cheaper_to_run_than_its/",
+    "post_hint": null,
+    "is_gallery": true,
+    "image_urls": [
+      "https://i.redd.it/0jt03iqxlq4i1.jpeg",
+      "https://i.redd.it/63e29fxxlq4i1.jpeg",
+      "https://i.redd.it/hweu2w4ylq4i1.jpeg"
+    ]
+  },
+  {
+    "id": "1y95hb9",
+    "title": "Grok bot turned $44 into $11k with 6 AI agents",
+    "author": "ReincarnatedAsAFilo",
+    "description": "",
+    "score": 0,
+    "num_comments": 7,
+    "created_utc": "2026-11-30T11:05:52+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y95hb9/grok_bot_turned_44_into_11k_with_6_ai_agents/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/eWVvYXUxNmRmcTRpMcVAGPBVuwj_alb8JEA7ScAZqC5S8ruI6qnOx6BG1HME.jpeg?format=pjpg&auto=webp&s=667ebfc09e032b0015cc5a5fcb1e6a2ca7e4aab3"
+    ]
+  },
+  {
+    "id": "1y949gv",
+    "title": "Microsoft CEO says Outlook outage almost fixed",
+    "author": "panganotchanga",
+    "description": "",
+    "score": 0,
+    "num_comments": 0,
+    "created_utc": "2026-11-30T09:51:47+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y949gv/microsoft_ceo_says_outlook_outage_almost_fixed/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/aW1yMHFmbjQycTRpMfyHp7K7lP59kuuL1V_NbPk5VfHKdGYihqpABaEqG0Xt.jpeg?format=pjpg&auto=webp&s=969f0b203962a2770fdf9bdf4adf03f66b8e0ed9"
+    ]
+  },
+  {
+    "id": "1y91qbo",
+    "title": "A developer in Italy ran a massive 744B parameter AI model, GLM 5.2, entirely offline on a laptop without a GPU",
+    "author": "ShortStatistician766",
+    "description": "",
+    "score": 0,
+    "num_comments": 19,
+    "created_utc": "2026-11-30T07:10:56+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y91qbo/a_developer_in_italy_ran_a_massive_744b_parameter/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/b3loaWkybmY5cDRpMd-wfZ6a5SOg9FUPU4gzrWR0Z_X-OHyPSE8pLTNS1GIa.png?format=pjpg&auto=webp&s=7ad8c76f7b313149e3123639dc11b28e9b8ae785"
+    ]
+  },
+  {
+    "id": "1y91hsl",
+    "title": "Small language models can run on your phone now",
+    "author": "professor_621422",
+    "description": "AI running directly on your phone is a huge milestone. No cloud dependency, better privacy, offline access, and lower costs. The future of AI might be less about bigger models and more about making them accessible everywhere.",
+    "score": 0,
+    "num_comments": 0,
+    "created_utc": "2026-11-30T06:56:59+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y91hsl/small_language_models_can_run_on_your_phone_now/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/dzRtcXVhank2cDRpMSwJBImbTcpMBkbuXIEqb7IP45NEuVDKz2q42zDbEBJY.png?format=pjpg&auto=webp&s=60df10fafe4bb2a74f403b389068b04f067b5c21"
+    ]
+  },
+  {
+    "id": "1y8kshs",
+    "title": "A 19-year-old built an AI computer that keeps your data private",
+    "author": "DeviceHot5026",
+    "description": "",
+    "score": 0,
+    "num_comments": 21,
+    "created_utc": "2026-11-29T17:52:24+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8kshs/a_19yearold_built_an_ai_computer_that_keeps_your/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/cTdtNWJsYnphbDRpMVtn_1-N-YIhAn4yGzvjJPbx3teVGlqCmKXnZqHj4fHP.png?auto=webp&s=a4dac3bcc41b2a9d9d6847c639c548a28f933725"
+    ]
+  },
+  {
+    "id": "1y8c7qe",
+    "title": "Local AI models are eating cloud revenue",
+    "author": "stevie_franc",
+    "description": "",
+    "score": 0,
+    "num_comments": 3,
+    "created_utc": "2026-11-29T11:06:44+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8c7qe/local_ai_models_are_eating_cloud_revenue/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/NDl0ZWZscGlhajRpMYd3oCkVlPTyF-fMZYJjpGvKRz1dg6KNSjCMk9AQxi97.jpeg?auto=webp&s=8dff0bcd8292b64927b1f06d7cd931252814a201"
+    ]
+  },
+  {
+    "id": "1y8bu6p",
+    "title": "Liquid AI's 1GB model runs on phones and beats larger models",
+    "author": "sad_matcha",
+    "description": "",
+    "score": 0,
+    "num_comments": 1,
+    "created_utc": "2026-11-29T10:43:32+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8bu6p/liquid_ais_1gb_model_runs_on_phones_and_beats/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/cWYxNndzdGc2ajRpMYWSSSlaG5wrolRW6cWXkgXnDaVfi3BOeHBndqpTNHNt.jpeg?format=pjpg&auto=webp&s=cdf514f74b8bb8b15f06021b69c04c0e452327a1"
+    ]
+  },
+  {
+    "id": "1y8b561",
+    "title": "New 1.7B model runs a 256K context AI agent locally",
+    "author": "Neither_Weird_3055",
+    "description": "",
+    "score": 0,
+    "num_comments": 1,
+    "created_utc": "2026-11-29T09:59:11+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y8b561/new_17b_model_runs_a_256k_context_ai_agent_locally/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/Y2ZxZWVzc2p5aTRpMfMRNIOFN7Eq9axipUxQwBnZbLLcZc0NTiOpYlQ7i5dW.png?format=pjpg&auto=webp&s=b7ee6edeadafd4833e53e10029417f90467dcbf4"
+    ]
+  },
+  {
+    "id": "1y7jg0p",
+    "title": "Tiny open source voice model claims to beat models way larger",
+    "author": "gr00vy_420",
+    "description": "",
+    "score": 0,
+    "num_comments": 9,
+    "created_utc": "2026-11-28T10:56:31+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y7jg0p/tiny_open_source_voice_model_claims_to_beat/",
+    "post_hint": "hosted:video",
+    "is_gallery": false,
+    "image_urls": [
+      "https://external-preview.redd.it/eHM4aWlhZ3YzYzRpMX7FXiKnnOgYqCbYvJAwuDA4ZwOT345Oi_PpQ8bdPvR6.png?format=pjpg&auto=webp&s=53e3eed181491fd354e72e24c4fce58cae8c502f"
+    ]
+  },
+  {
+    "id": "1y77xo2",
+    "title": "Claude Code can now set up your own uncensored LLM locally",
+    "author": "AvrilGrace",
+    "description": "https://x.com/0xMovez/status/2123837068547588543",
+    "score": 0,
+    "num_comments": 25,
+    "created_utc": "2026-11-28T00:02:30+00:00",
+    "permalink": "https://www.reddit.com/r/SmallModel/comments/1y77xo2/claude_code_can_now_set_up_your_own_uncensored/",
+    "post_hint": "image",
+    "is_gallery": false,
+    "image_urls": [
+      "https://i.redd.it/6utdfmz6v84i1.png"
+    ]
+  }
+]
