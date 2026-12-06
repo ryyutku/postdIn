@@ -1,0 +1,17 @@
+# config/twitter_sources.yaml
+
+keywords:
+  - query: "small language model"
+    min_likes: 50
+    limit: 50
+  - query: "quantization llm"
+    min_likes: 30
+    limit: 30
+
+accounts:
+  - handle: OpenAI
+    min_likes: 100
+    limit: 20
+  - handle: GoogleDeepMind
+    min_likes: 100
+    limit: 20

@@ -1,0 +1,767 @@
+[
+  {
+    "tweet_id": "2129265016436334731",
+    "user": {
+      "screen_name": "OpenAI",
+      "name": "OpenAI"
+    },
+    "timestamp": "Sat Dec 05 17:21:54 +0000 2026",
+    "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://t.co/yq9pJFAEkc",
+    "embedded_text": null,
+    "emojis": null,
+    "comments": 1025,
+    "likes": 11361,
+    "retweets": 2070,
+    "media": {
+      "image_links": [],
+      "video_links": []
+    },
+    "tweet_url": "https://x.com/OpenAI/status/2129265016436334731",
+    "raw": {
+      "__typename": "Tweet",
+      "card": {
+        "legacy": {
+          "binding_values": [
+            {
+              "key": "photo_image_full_size_large",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 419,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=800x419",
+                  "width": 800
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "thumbnail_image",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=280x150",
+                  "width": 267
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "description",
+              "value": {
+                "string_value": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "domain",
+              "value": {
+                "string_value": "openai.com",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "thumbnail_image_large",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=800x320_1",
+                  "width": 569
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "summary_photo_image_small",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 202,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=386x202",
+                  "width": 386
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "thumbnail_image_original",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 900,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=orig",
+                  "width": 1600
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "site",
+              "value": {
+                "scribe_key": "publisher_id",
+                "type": "USER",
+                "user_value": {
+                  "id_str": "4398626122",
+                  "path": []
+                }
+              }
+            },
+            {
+              "key": "photo_image_full_size_small",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 202,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=386x202",
+                  "width": 386
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "summary_photo_image_large",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 419,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=800x419",
+                  "width": 800
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "thumbnail_image_small",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 81,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=144x144",
+                  "width": 144
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "thumbnail_image_x_large",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 900,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=png&name=2048x2048_2_exp",
+                  "width": 1600
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "photo_image_full_size_original",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 900,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=orig",
+                  "width": 1600
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "photo_image_full_size_alt_text",
+              "value": {
+                "string_value": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "vanity_url",
+              "value": {
+                "scribe_key": "vanity_url",
+                "string_value": "openai.com",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "photo_image_full_size",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 314,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=600x314",
+                  "width": 600
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "summary_photo_image_alt_text",
+              "value": {
+                "string_value": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "thumbnail_image_color",
+              "value": {
+                "image_color_value": {
+                  "palette": [
+                    {
+                      "percentage": 71.06,
+                      "rgb": {
+                        "blue": 246,
+                        "green": 117,
+                        "red": 108
+                      }
+                    },
+                    {
+                      "percentage": 21.48,
+                      "rgb": {
+                        "blue": 249,
+                        "green": 149,
+                        "red": 183
+                      }
+                    },
+                    {
+                      "percentage": 5.28,
+                      "rgb": {
+                        "blue": 252,
+                        "green": 213,
+                        "red": 211
+                      }
+                    },
+                    {
+                      "percentage": 1.09,
+                      "rgb": {
+                        "blue": 250,
+                        "green": 178,
+                        "red": 165
+                      }
+                    },
+                    {
+                      "percentage": 0.64,
+                      "rgb": {
+                        "blue": 247,
+                        "green": 142,
+                        "red": 117
+                      }
+                    }
+                  ]
+                },
+                "type": "IMAGE_COLOR"
+              }
+            },
+            {
+              "key": "title",
+              "value": {
+                "string_value": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "summary_photo_image_color",
+              "value": {
+                "image_color_value": {
+                  "palette": [
+                    {
+                      "percentage": 71.06,
+                      "rgb": {
+                        "blue": 246,
+                        "green": 117,
+                        "red": 108
+                      }
+                    },
+                    {
+                      "percentage": 21.48,
+                      "rgb": {
+                        "blue": 249,
+                        "green": 149,
+                        "red": 183
+                      }
+                    },
+                    {
+                      "percentage": 5.28,
+                      "rgb": {
+                        "blue": 252,
+                        "green": 213,
+                        "red": 211
+                      }
+                    },
+                    {
+                      "percentage": 1.09,
+                      "rgb": {
+                        "blue": 250,
+                        "green": 178,
+                        "red": 165
+                      }
+                    },
+                    {
+                      "percentage": 0.64,
+                      "rgb": {
+                        "blue": 247,
+                        "green": 142,
+                        "red": 117
+                      }
+                    }
+                  ]
+                },
+                "type": "IMAGE_COLOR"
+              }
+            },
+            {
+              "key": "summary_photo_image_x_large",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 900,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=png&name=2048x2048_2_exp",
+                  "width": 1600
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "summary_photo_image",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 314,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=600x314",
+                  "width": 600
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "photo_image_full_size_color",
+              "value": {
+                "image_color_value": {
+                  "palette": [
+                    {
+                      "percentage": 71.06,
+                      "rgb": {
+                        "blue": 246,
+                        "green": 117,
+                        "red": 108
+                      }
+                    },
+                    {
+                      "percentage": 21.48,
+                      "rgb": {
+                        "blue": 249,
+                        "green": 149,
+                        "red": 183
+                      }
+                    },
+                    {
+                      "percentage": 5.28,
+                      "rgb": {
+                        "blue": 252,
+                        "green": 213,
+                        "red": 211
+                      }
+                    },
+                    {
+                      "percentage": 1.09,
+                      "rgb": {
+                        "blue": 250,
+                        "green": 178,
+                        "red": 165
+                      }
+                    },
+                    {
+                      "percentage": 0.64,
+                      "rgb": {
+                        "blue": 247,
+                        "green": 142,
+                        "red": 117
+                      }
+                    }
+                  ]
+                },
+                "type": "IMAGE_COLOR"
+              }
+            },
+            {
+              "key": "photo_image_full_size_x_large",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 900,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=png&name=2048x2048_2_exp",
+                  "width": 1600
+                },
+                "type": "IMAGE"
+              }
+            },
+            {
+              "key": "card_url",
+              "value": {
+                "scribe_key": "card_url",
+                "string_value": "https://t.co/YggM0X3ctu",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "summary_photo_image_original",
+              "value": {
+                "image_value": {
+                  "alt": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+                  "height": 900,
+                  "url": "https://pbs.twimg.com/card_img/2129264770020941824/vx-I2da-?format=jpg&name=orig",
+                  "width": 1600
+                },
+                "type": "IMAGE"
+              }
+            }
+          ],
+          "card_platform": {
+            "platform": {
+              "audience": {
+                "name": "production"
+              },
+              "device": {
+                "name": "Swift",
+                "version": "12"
+              }
+            }
+          },
+          "name": "summary_large_image",
+          "url": "https://t.co/YggM0X3ctu",
+          "user_refs_results": [
+            {
+              "result": {
+                "__typename": "User",
+                "action_counts": {
+                  "favorites_count": 2646
+                },
+                "affiliates_highlighted_label": {},
+                "avatar": {
+                  "image_url": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_normal.jpg"
+                },
+                "banner": {
+                  "image_url": "https://pbs.twimg.com/profile_banners/4398626122/1777662919"
+                },
+                "core": {
+                  "created_at": "Sun Dec 06 22:51:08 +0000 2015",
+                  "name": "OpenAI",
+                  "screen_name": "OpenAI"
+                },
+                "follow_request_sent": false,
+                "has_graduated_access": true,
+                "id": "VXNlcjo0Mzk4NjI2MTIy",
+                "is_blue_verified": true,
+                "location": {
+                  "location": ""
+                },
+                "media_permissions": {
+                  "can_media_tag": true
+                },
+                "notifications_settings": {
+                  "notifications_enabled": false
+                },
+                "parody_commentary_fan_label": "None",
+                "pinned_items": {
+                  "tweet_ids_str": [
+                    "2128136924430991456"
+                  ]
+                },
+                "possibly_sensitive": false,
+                "privacy": {
+                  "protected": false
+                },
+                "profile_bio": {
+                  "description": "OpenAI\u2019s mission is to ensure that artificial general intelligence benefits all of humanity. We\u2019re hiring: https://t.co/dJGr6LgzPA",
+                  "entities": {
+                    "description": {
+                      "urls": [
+                        {
+                          "display_url": "openai.com/jobs",
+                          "expanded_url": "http://openai.com/jobs",
+                          "indices": [
+                            107,
+                            130
+                          ],
+                          "url": "https://t.co/dJGr6LgzPA"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "urls": [
+                        {
+                          "display_url": "openai.com",
+                          "expanded_url": "https://openai.com",
+                          "indices": [
+                            0,
+                            23
+                          ],
+                          "url": "https://t.co/3bPlZZkvdL"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "profile_description_language": "en",
+                "profile_image_shape": "Square",
+                "profile_metadata": {
+                  "profile_interstitial_type": ""
+                },
+                "profile_translation": {
+                  "translator_type": "none"
+                },
+                "relationship_counts": {
+                  "followers": 5598895,
+                  "following": 4
+                },
+                "relationship_perspectives": {
+                  "blocked_by": false,
+                  "blocking": false,
+                  "followed_by": false,
+                  "following": false,
+                  "live_following": false,
+                  "muting": false
+                },
+                "rest_id": "4398626122",
+                "super_follow_eligible": false,
+                "super_followed_by": false,
+                "super_following": false,
+                "tweet_counts": {
+                  "media_tweets": 793,
+                  "tweets": 2294
+                },
+                "verification": {
+                  "verified": false,
+                  "verified_type": "Business"
+                },
+                "website": {
+                  "url": "https://t.co/3bPlZZkvdL"
+                }
+              }
+            }
+          ]
+        },
+        "rest_id": "https://t.co/YggM0X3ctu"
+      },
+      "core": {
+        "user_results": {
+          "result": {
+            "__typename": "User",
+            "action_counts": {
+              "favorites_count": 2646
+            },
+            "affiliates_highlighted_label": {},
+            "avatar": {
+              "image_url": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_normal.jpg"
+            },
+            "banner": {
+              "image_url": "https://pbs.twimg.com/profile_banners/4398626122/1777662919"
+            },
+            "core": {
+              "created_at": "Sun Dec 06 22:51:08 +0000 2015",
+              "name": "OpenAI",
+              "screen_name": "OpenAI"
+            },
+            "follow_request_sent": false,
+            "has_graduated_access": true,
+            "id": "VXNlcjo0Mzk4NjI2MTIy",
+            "is_blue_verified": true,
+            "location": {
+              "location": ""
+            },
+            "media_permissions": {
+              "can_media_tag": true
+            },
+            "notifications_settings": {
+              "notifications_enabled": false
+            },
+            "parody_commentary_fan_label": "None",
+            "pinned_items": {
+              "tweet_ids_str": [
+                "2128136924430991456"
+              ]
+            },
+            "possibly_sensitive": false,
+            "privacy": {
+              "protected": false
+            },
+            "profile_bio": {
+              "description": "OpenAI\u2019s mission is to ensure that artificial general intelligence benefits all of humanity. We\u2019re hiring: https://t.co/dJGr6LgzPA",
+              "entities": {
+                "description": {
+                  "urls": [
+                    {
+                      "display_url": "openai.com/jobs",
+                      "expanded_url": "http://openai.com/jobs",
+                      "indices": [
+                        107,
+                        130
+                      ],
+                      "url": "https://t.co/dJGr6LgzPA"
+                    }
+                  ]
+                },
+                "url": {
+                  "urls": [
+                    {
+                      "display_url": "openai.com",
+                      "expanded_url": "https://openai.com",
+                      "indices": [
+                        0,
+                        23
+                      ],
+                      "url": "https://t.co/3bPlZZkvdL"
+                    }
+                  ]
+                }
+              }
+            },
+            "profile_description_language": "en",
+            "profile_image_shape": "Square",
+            "profile_metadata": {
+              "profile_interstitial_type": ""
+            },
+            "profile_translation": {
+              "translator_type": "none"
+            },
+            "relationship_counts": {
+              "followers": 5598895,
+              "following": 4
+            },
+            "relationship_perspectives": {
+              "blocked_by": false,
+              "blocking": false,
+              "followed_by": false,
+              "following": false,
+              "live_following": false,
+              "muting": false
+            },
+            "rest_id": "4398626122",
+            "super_follow_eligible": false,
+            "super_followed_by": false,
+            "super_following": false,
+            "tweet_counts": {
+              "media_tweets": 793,
+              "tweets": 2294
+            },
+            "verification": {
+              "verified": false,
+              "verified_type": "Business"
+            },
+            "website": {
+              "url": "https://t.co/3bPlZZkvdL"
+            }
+          }
+        }
+      },
+      "edit_control": {
+        "edit_tweet_ids": [
+          "2129265016436334731"
+        ],
+        "editable_until_msecs": "1796494914000",
+        "edits_remaining": "5",
+        "is_edit_eligible": true
+      },
+      "grok_analysis_button": true,
+      "is_translatable": false,
+      "legacy": {
+        "bookmark_count": 3355,
+        "bookmarked": false,
+        "conversation_id_str": "2129265016436334731",
+        "created_at": "Sat Dec 05 17:21:54 +0000 2026",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "openai.com/index/joint-st\u2026",
+              "expanded_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+              "indices": [
+                78,
+                101
+              ],
+              "url": "https://t.co/YggM0X3ctu"
+            }
+          ]
+        },
+        "favorite_count": 11361,
+        "favorited": false,
+        "full_text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://t.co/YggM0X3ctu",
+        "id_str": "2129265016436334731",
+        "is_quote_status": false,
+        "lang": "en",
+        "possibly_sensitive": false,
+        "possibly_sensitive_editable": true,
+        "quote_count": 1276,
+        "reply_count": 1025,
+        "retweet_count": 2070,
+        "retweeted": false,
+        "user_id_str": "4398626122"
+      },
+      "note_tweet": {
+        "is_expandable": false,
+        "note_tweet_results": {
+          "result": {
+            "entity_set": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [
+                {
+                  "display_url": "openai.com/index/joint-st\u2026",
+                  "expanded_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+                  "indices": [
+                    78,
+                    101
+                  ],
+                  "url": "https://t.co/yq9pJFAEkc"
+                }
+              ],
+              "user_mentions": []
+            },
+            "id": "Tm90ZVR3ZWV0OjIxMjkyNjUwMTYzMzE1MjYxNDQ=",
+            "media": {
+              "inline_media": []
+            },
+            "richtext": {
+              "richtext_tags": [
+                {
+                  "from_index": 0,
+                  "richtext_types": [
+                    "Bold"
+                  ],
+                  "to_index": 76
+                }
+              ]
+            },
+            "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://t.co/yq9pJFAEkc"
+          }
+        }
+      },
+      "quick_promote_eligibility": {
+        "eligibility": "IneligibleNotVerified"
+      },
+      "rest_id": "2129265016436334731",
+      "unmention_data": {},
+      "views": {
+        "count": "4022542",
+        "state": "EnabledWithCount"
+      }
+    },
+    "views": 4022542,
+    "quotes": 1276,
+    "bookmarks": 3355,
+    "lang": "en",
+    "hashtags": [],
+    "mentions": [],
+    "urls": [
+      "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    ],
+    "in_reply_to_tweet_id": null,
+    "in_reply_to_user": null,
+    "is_quote": false,
+    "is_retweet": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+  }
+]
